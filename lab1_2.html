@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 2</title>
+</head>
+
+<body>
+
+<script src="lab2-2.js"></script>
+
+<script>
+
+let text = `
+Email: test@gmail.com
+Date: 2024-05-10
+Color: rgba(255, 0, 0, 0.5)
+Hex: #FFAA00
+Number: 25
+<img src="photo.jpg">
+`;
+
+console.log(isIPAddress("192.168.1.1"));
+
+console.log(findRGBA(text));
+
+console.log(findHexColor(text));
+
+console.log(findTags(text,"img"));
+
+console.log(findPosNum(text));
+
+console.log(findDates(text));
+
+console.log(findEmail(text));
+
+</script>
+
+</body>
+</html>
